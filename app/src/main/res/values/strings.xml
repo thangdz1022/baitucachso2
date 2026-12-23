@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CameraLab</string>
+    <string name="capture">Chụp ảnh</string>
+    <string name="switch_camera">Đổi camera</string>
+    <string name="torch">Đèn flash</string>
+    <string name="sensor_screen">Sensor</string>
+    <string name="xyz_placeholder">x=0.0  y=0.0  z=0.0</string>
+    <string name="sensor_title">Cảm biến</string>
+    <string name="accel_title">Gia tốc kế (m/s²)</string>
+    <string name="light_title">Cảm biến ánh sáng</string>
+    <string name="light_placeholder">--</string>
+    <string name="no_accel">Máy không có gia tốc kế</string>
+    <string name="no_light">Máy không có cảm biến ánh sáng</string>
+    <string name="no_flash">Camera này không có đèn flash</string>
+    <string name="no_camera">Không mở được camera phù hợp</string>
+    <string name="permission_title">Cần quyền Camera</string>
+    <string name="permission_message">Ứng dụng cần camera để chụp ảnh và lưu vào thư viện.</string>
+    <string name="agree">Đồng ý</string>
+    <string name="cancel">Huỷ</string>
+    <string name="permission_denied">Chưa có đủ quyền để dùng camera</string>
+    <string name="open_settings">Mở Cài đặt</string>
+    <string name="saved_format">Đã lưu: %1$s</string>
+    <string name="capture_error">Lỗi chụp ảnh</string>
+    <string name="compass_title">La bàn</string>
+    <string name="no_rotation">Máy không có cảm biến xoay</string>
+    <string name="brightness_format">Độ sáng khung hình: %1$d</string>
+    <string name="linear_format">Sau lọc (bỏ trọng lực): %1$.2f, %2$.2f, %3$.2f</string>
+    <string name="gforce_format">g-force: %1$.2f g</string>
+    <string name="heading_format">%1$d°</string>
+    <string name="north_arrow">N\n↑</string>
+    <string name="shake_format">Số lần lắc: %1$d</string>
+</resources>
